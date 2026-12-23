@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zadanie 39</title>
+    <style>
+        #menu{color:green;}
+        #czerwony{color:red;}
+        #niebieski{color:blue;}
+    </style>
+    <script>
+         function fun_mas() { 
+      //var x_mas = prompt("Podaj kolor", ""); 
+      var x_mas = document.getElementById('pole');
+        if(x_mas.value == "1" || x_mas.value.toLowerCase() == "czerwony") { 
+            //document.write('<h1 style="color:red;">wczytałeś kolor czerwony</h1><br />');} 
+            document.getElementById('odpowiedz').innerHTML = '<h1 style="color:red;">wczytałeś kolor czerwony</h1><br />'}
+        else if(x_mas.value == "2" || x_mas.value.toLowerCase() == "niebieski") { 
+            //document.write('<h1 style="color:blue;">wczytałeś kolor niebieski</h1><br />'); 
+            document.getElementById('odpowiedz').innerHTML = '<h1 style="color:blue;">wczytałeś kolor niebieski</h1><br />'}
+  } 
+    </script>
+</head>
+<body>
+    <div id="menu">
+        <h4>MENU</h4>  
+        <span id="czerwony">1 - CZERWONY<br></span> 
+        <span id="niebieski"> 2 - NIEBIESKI<br></span>
+        <input type="text" id="pole"><br>
+        <input type="button" value="Sprawdż" onclick="fun_mas()"><br><br>
+        <p id="odpowiedz"></p>
+    </div>
+</body>
+</html>
